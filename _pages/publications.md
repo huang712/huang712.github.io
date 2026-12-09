@@ -66,6 +66,7 @@ Yin, Cong, Junming Xia, **Feixiong Huang**, Wei Li, Weihua Bai, Yueqiang Sun, Co
 Xia, Junming, Weihua Bai, Yueqiang Sun, Qifei Du, **Feixiong Huang**, Cong Yin, Lichang Duan et al. "Calibration and wind speed retrieval for the Fengyun-3E Meteorological Satellite GNSS-R Mission." In *2021 IEEE Specialist Meeting on Reflectometry using GNSS and other Signals of Opportunity (GNSS+ R)*, pp. 25-28. IEEE, 2021. -->
 
 Book Chapter
+======
 **Huang, Feixiong**, and Yinghui Xue. ["Calibration of Spaceborne GNSS-R Measurements"](https://link.springer.com/chapter/10.1007/978-981-92-2325-1_3) *Advances in GNSS Reflectometry: Receiver Design, Signal Processing, Machine Learning-Based Model Construction, and Disaster Monitoring*. Singapore: Springer Nature Singapore, 2026. 75-101.
 
 Open Source Code
