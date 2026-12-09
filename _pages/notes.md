@@ -17,6 +17,7 @@ About GNSS-R Products of FY-3 Missions
 | FY-3E   | 2021/07/05   | 836 km, 98.5°  | 
 | FY-3G   | 2023/04/16   | 407 km, 50°    | 
 | FY-3F   | 2023/08/03   | 836 km, 98.5°  | 
+| FY-3H   | 2025/09/27   | 836 km, 98.5°  | 
 |-----------------------------|
 
 Data Download: [FENGYUN Satellite Data Center](http://data.nsmc.org.cn/portalsite/default.aspx?currentculture=en-US)

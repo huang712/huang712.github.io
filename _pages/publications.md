@@ -9,13 +9,17 @@ redirect_from:
 
 {% include base_path %}
 
-First Author/Communication
+Representative Publication
 ======
+**Huang, Feixiong**, Junming Xia, Wenqiang Lu, Cong Yin, Dongwei Wang, Cheng Liu, Xiaochun Zhai et al. ["Calibration of the Spaceborne GNSS-R Specular Delay Tracking on Fengyun-3 Missions and Its Impact on Ocean Wind Retrieval"](https://ieeexplore.ieee.org/document/11475542) *IEEE Transactions on Geoscience and Remote Sensing* 64 (2026): 1-12.
+
+**Huang, Feixiong**, Cong Yin, Yan Liu, Yueqiang Sun, Junming Xia, Weihua Bai, Qi Tang et al. ["Tianmu-1 Constellation GNSS-R In-orbit Performance: Spatiotemporal Characteristics, Product Applications and Polarimetric Features"](https://ieeexplore.ieee.org/document/11044332) *IEEE Transactions on Geoscience and Remote Sensing* 63 (2025): 1-20.
+
 Sun, Yueqiang, **Feixiong Huang**, Junming Xia, Cong Yin, Weihua Bai, Qifei Du, Xianyi Wang, Yuerong Cai, Wei Li, Guanglin Yang, and et al. 2023. ["GNOS-II on Fengyun-3 Satellite Series: Exploration of Multi-GNSS Reflection Signals for Operational Applications"](https://www.mdpi.com/2072-4292/15/24/5756) *Remote Sensing* 15, no. 24: 5756 (2023).
 
 **Huang, Feixiong**, Cong Yin, Junming Xia, Xianyi Wang, Yueqiang Sun, Weihua Bai, Tongsheng Qiu, Qifei Du, Guanglin Yang, and Qi Zheng. ["Analysis and Mitigation of Radio Frequency Interference in Spaceborne GNSS Ocean Reflectometry Data."](https://ieeexplore.ieee.org/document/10164173) *IEEE Transactions on Geoscience and Remote Sensing* (2023).
 
-Yin, Cong, **Feixiong Huang**, Junming Xia, Weihua Bai, Yueqiang Sun, Guanglin Yang, Xiaochun Zhai et al. ["Soil Moisture Retrieval from Multi-GNSS Reflectometry on FY-3E GNOS-II by Land Cover Classification."](https://www.mdpi.com/2072-4292/15/4/1097) *Remote Sensing* 15, no. 4 (2023): 1097.
+<!-- Yin, Cong, **Feixiong Huang**, Junming Xia, Weihua Bai, Yueqiang Sun, Guanglin Yang, Xiaochun Zhai et al. ["Soil Moisture Retrieval from Multi-GNSS Reflectometry on FY-3E GNOS-II by Land Cover Classification."](https://www.mdpi.com/2072-4292/15/4/1097) *Remote Sensing* 15, no. 4 (2023): 1097. -->
 
 **Huang, Feixiong**, Junming Xia, Cong Yin, Xiaochun Zhai, Guanglin Yang, Weihua Bai, Yueqiang Sun et al. ["Spaceborne GNSS Reflectometry With Galileo Signals on FY-3E/GNOS-II: Measurements, Calibration, and Wind Speed Retrieval."](http://ieeexplore.ieee.org/document/10034740) *IEEE Geoscience and Remote Sensing Letters* 20 (2023): 1-5.
 
@@ -28,7 +32,7 @@ Yin, Cong, **Feixiong Huang**, Junming Xia, Weihua Bai, Yueqiang Sun, Guanglin Y
 **Huang, Feixiong**, James L. Garrison, S. Mark Leidner, Bachir Annane, Ross Hoffman, Giuseppe Grieco, and Ad Stoffelen. ["A Forward Model for Data Assimilation of GNSS Ocean Reflectometry Delay-Doppler Maps."](https://ieeexplore.ieee.org/document/9125968) *IEEE Transactions on Geoscience and Remote Sensing*. 2020, 59(3): 2643-2656.
 
 **Huang, Feixiong**, James L. Garrison, Nereida Rodriguez-Alvarez, Andrew J. O’Brien, Kaitie M. Schoenfeldt, Soon Chye Ho, and Han Zhang. ["Sequential Processing of GNSS-R Delay-Doppler Maps to Estimate the Ocean Surface Wind Field."](https://ieeexplore.ieee.org/abstract/document/8807371) *IEEE Transactions on Geoscience and Remote Sensing*. 2019, 57(12): 10202-10217.
-
+<!-- 
 Co-author
 ======
 Jin, Shuanggen, Adriano Camps, Yan Jia, Feng Wang, Manuel Martin-Neira, **Feixiong Huang**, Qingyun Yan et al. "Remote sensing and its applications using GNSS reflected signals: advances and prospects." *Satellite Navigation* 5, no. 1 (2024): 19.
@@ -61,7 +65,10 @@ Conference Papers
 
 Yin, Cong, Junming Xia, **Feixiong Huang**, Wei Li, Weihua Bai, Yueqiang Sun, Congliang Liu et al. "Sea Ice Detection with FY3E GNOS II GNSS Reflectometry." In *2021 IEEE Specialist Meeting on Reflectometry using GNSS and other Signals of Opportunity (GNSS+ R)*, pp. 36-38. IEEE, 2021.
 
-Xia, Junming, Weihua Bai, Yueqiang Sun, Qifei Du, **Feixiong Huang**, Cong Yin, Lichang Duan et al. "Calibration and wind speed retrieval for the Fengyun-3E Meteorological Satellite GNSS-R Mission." In *2021 IEEE Specialist Meeting on Reflectometry using GNSS and other Signals of Opportunity (GNSS+ R)*, pp. 25-28. IEEE, 2021.
+Xia, Junming, Weihua Bai, Yueqiang Sun, Qifei Du, **Feixiong Huang**, Cong Yin, Lichang Duan et al. "Calibration and wind speed retrieval for the Fengyun-3E Meteorological Satellite GNSS-R Mission." In *2021 IEEE Specialist Meeting on Reflectometry using GNSS and other Signals of Opportunity (GNSS+ R)*, pp. 25-28. IEEE, 2021. -->
+
+Book Chapter
+**Huang, Feixiong**, and Yinghui Xue. ["Calibration of Spaceborne GNSS-R Measurements"](https://link.springer.com/chapter/10.1007/978-981-92-2325-1_3) *Advances in GNSS Reflectometry: Receiver Design, Signal Processing, Machine Learning-Based Model Construction, and Disaster Monitoring*. Singapore: Springer Nature Singapore, 2026. 75-101.
 
 Open Source Code
 ======
@@ -71,7 +78,7 @@ Technical Reports
 ======
 **Huang, Feixiong**, Giuseppe Grieco, and Ad Stoffelen. “GNSS-R Processing and NWP Assimilation.” EUMETSAT OSI SAF (2019). [Link](https://osi-saf.eumetsat.int/community/stories/gnss-r-processing-and-nwp-assimilation)
 
-Chinese Patents
+<!-- Chinese Patents
 ======
 CN116224379A，一种NBRCS修正方法、装置、电子设备及存储介质，2023  
-CN116184463A，一种宽刈幅海面风场反演方法、装置、设备和介质，2023  
+CN116184463A，一种宽刈幅海面风场反演方法、装置、设备和介质，2023   -->
