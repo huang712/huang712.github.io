@@ -9,7 +9,7 @@ redirect_from:
 
 {% include base_path %}
 
-Representative Publication
+Representative Publications
 ======
 **Huang, Feixiong**, Junming Xia, Wenqiang Lu, Cong Yin, Dongwei Wang, Cheng Liu, Xiaochun Zhai et al. ["Calibration of the Spaceborne GNSS-R Specular Delay Tracking on Fengyun-3 Missions and Its Impact on Ocean Wind Retrieval"](https://ieeexplore.ieee.org/document/11475542) *IEEE Transactions on Geoscience and Remote Sensing* 64 (2026): 1-12.
 
@@ -18,8 +18,6 @@ Representative Publication
 Sun, Yueqiang, **Feixiong Huang**, Junming Xia, Cong Yin, Weihua Bai, Qifei Du, Xianyi Wang, Yuerong Cai, Wei Li, Guanglin Yang, and et al. 2023. ["GNOS-II on Fengyun-3 Satellite Series: Exploration of Multi-GNSS Reflection Signals for Operational Applications"](https://www.mdpi.com/2072-4292/15/24/5756) *Remote Sensing* 15, no. 24: 5756 (2023).
 
 **Huang, Feixiong**, Cong Yin, Junming Xia, Xianyi Wang, Yueqiang Sun, Weihua Bai, Tongsheng Qiu, Qifei Du, Guanglin Yang, and Qi Zheng. ["Analysis and Mitigation of Radio Frequency Interference in Spaceborne GNSS Ocean Reflectometry Data."](https://ieeexplore.ieee.org/document/10164173) *IEEE Transactions on Geoscience and Remote Sensing* (2023).
-
-<!-- Yin, Cong, **Feixiong Huang**, Junming Xia, Weihua Bai, Yueqiang Sun, Guanglin Yang, Xiaochun Zhai et al. ["Soil Moisture Retrieval from Multi-GNSS Reflectometry on FY-3E GNOS-II by Land Cover Classification."](https://www.mdpi.com/2072-4292/15/4/1097) *Remote Sensing* 15, no. 4 (2023): 1097. -->
 
 **Huang, Feixiong**, Junming Xia, Cong Yin, Xiaochun Zhai, Guanglin Yang, Weihua Bai, Yueqiang Sun et al. ["Spaceborne GNSS Reflectometry With Galileo Signals on FY-3E/GNOS-II: Measurements, Calibration, and Wind Speed Retrieval."](http://ieeexplore.ieee.org/document/10034740) *IEEE Geoscience and Remote Sensing Letters* 20 (2023): 1-5.
 
@@ -32,8 +30,8 @@ Sun, Yueqiang, **Feixiong Huang**, Junming Xia, Cong Yin, Weihua Bai, Qifei Du, 
 **Huang, Feixiong**, James L. Garrison, S. Mark Leidner, Bachir Annane, Ross Hoffman, Giuseppe Grieco, and Ad Stoffelen. ["A Forward Model for Data Assimilation of GNSS Ocean Reflectometry Delay-Doppler Maps."](https://ieeexplore.ieee.org/document/9125968) *IEEE Transactions on Geoscience and Remote Sensing*. 2020, 59(3): 2643-2656.
 
 **Huang, Feixiong**, James L. Garrison, Nereida Rodriguez-Alvarez, Andrew J. O’Brien, Kaitie M. Schoenfeldt, Soon Chye Ho, and Han Zhang. ["Sequential Processing of GNSS-R Delay-Doppler Maps to Estimate the Ocean Surface Wind Field."](https://ieeexplore.ieee.org/abstract/document/8807371) *IEEE Transactions on Geoscience and Remote Sensing*. 2019, 57(12): 10202-10217.
-<!-- 
-Co-author
+
+<!-- Co-author
 ======
 Jin, Shuanggen, Adriano Camps, Yan Jia, Feng Wang, Manuel Martin-Neira, **Feixiong Huang**, Qingyun Yan et al. "Remote sensing and its applications using GNSS reflected signals: advances and prospects." *Satellite Navigation* 5, no. 1 (2024): 19.
 

@@ -9,7 +9,7 @@ redirect_from:
 
 {% include base_path %}
 
-<!-- Invited Talks
+ <!-- Invited Talks
 ======
 北斗/GNSS-R数据定标与海面风速反演，2023/10，自然资源部第二海洋研究所   
 北斗/GNSS-R海洋遥感，2023/10，中国空间科学大会青年学术沙龙    
@@ -21,16 +21,26 @@ Overview of GNSS+R Remote Sensing, 2022/05, 北京大学
 Conference and Workshop Presentations
 ======
 ## After 2020  
-An In-orbit Demonstration of LEO-PNT Reflectometry (LEO-R)，2026/10，2026 IEEE AG-GARSS（Outstanding Session Organizer Award）
-Introduction to the GNSS-R Ocean Surface Wind Product of the Chinese Fengyun-3 series and Tianmu-1 Small Satellite Constellation，2025/05，17th International Wind Workshop
-Evaluation and Applications of Ocean Surface Wind Product From Fengyun-3 and Tianmu-1 GNSS-R Constellations，2025/05，IOVWST 2025
-On the Differences of GNSS Systems in Spaceborne GNSS-R Applications，2025/04，IEEE GNSS+R 2025
-​Progress on the GNSS-R Product from Fengyun-3 Missions，2024/07，IEEE IGARSS 2024
-A Review of the GNSS-R Wind Product from the Chinese Fengyun-3 Constellation，2023/12，IOVWST 2023  
-The development of microsatellite-based GNSS remote sensing and photometer in NSSC，2022/12, NSSC-UPC Mini-workshop on Remote Sensing  
+An In-orbit Demonstration of LEO-PNT Reflectometry (LEO-R), 2026/10, 2026 IEEE AG-GARSS (Outstanding Session Organizer Award)  
+
+Introduction to the GNSS-R Ocean Surface Wind Product of the Chinese Fengyun-3 series and Tianmu-1 Small Satellite Constellation, 2025/05, 17th International Wind Workshop 
+
+Evaluation and Applications of Ocean Surface Wind Product From Fengyun-3 and Tianmu-1 GNSS-R Constellations, 2025/05, IOVWST 2025  
+
+On the Differences of GNSS Systems in Spaceborne GNSS-R Applications, 2025/04, IEEE GNSS+R 2025  
+
+Progress on the GNSS-R Product from Fengyun-3 Missions, 2024/07, IEEE IGARSS 2024  
+
+A Review of the GNSS-R Wind Product from the Chinese Fengyun-3 Constellation, 2023/12, IOVWST 2023  
+
+The development of microsatellite-based GNSS remote sensing and photometer in NSSC, 2022/12, NSSC-UPC Mini-workshop on Remote Sensing  
+
 Updates on the GNSS-R Ocean Wind Product from FY-3E GNOS-II Mission, 2022/10, 11th ESA-China GNSS-R Workshop  
-NSSC’s GNSS-R Research Progress in 2021, 2021/11, 10-TH ESA-China GNSS-R Workshop  
+
+NSSC's GNSS-R Research Progress in 2021, 2021/11, 10-TH ESA-China GNSS-R Workshop  
+
 GNSS Reflectometry of GNOS-II on FengYun-3E Satellite: Mission Review and Prelinimary Results, 2021/11, AOMSUC-11 & FY-USERCON 2021  
+
 Preliminary Validation of FengYun-3E GNOS-II GNSS-R Wind Product, 2021/09, IEEE GNSS+R 2021  
 
 ## Before 2020  
